@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RealGud Clip Uploader</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 16px; line-height: 1.6; color: #1d1d1f; background: #fff; }
+  h1 { font-size: 1.8rem; margin-bottom: 0.2rem; }
+  nav a { margin-right: 16px; }
+  .muted { color: #555; }
+</style>
+</head>
+<body>
+<h1>RealGud Clip Uploader</h1>
+<p class="muted">A personal tool for one creator's own Free Fire gameplay clips.</p>
+<nav><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></nav>
+
+<h2>What it does</h2>
+<p>RealGud Clip Uploader is a private desktop tool used only by the owner of the TikTok account it connects to.
+It edits the owner's own gameplay recordings into short videos and sends each finished video to the owner's
+TikTok inbox as a draft, using the TikTok Content Posting API (scope <code>video.upload</code>).
+The owner then opens the TikTok app, reviews the draft, adds a sound and caption, and decides whether to post it.</p>
+
+<h2>Who can use it</h2>
+<p>The tool is not offered to the public. It runs on the owner's own computer and only connects the owner's own TikTok account.</p>
+
+<h2>How it works</h2>
+<ol>
+  <li>The owner signs in once with TikTok (Login Kit for Desktop) and approves the requested permissions.</li>
+  <li>When a video is ready and approved by the owner, the tool uploads it to the owner's TikTok inbox as a draft.</li>
+  <li>The owner completes or discards the post inside the TikTok app. Nothing is published automatically.</li>
+</ol>
+</body>
+</html>
